@@ -23,12 +23,13 @@ https://globalgamejam.org/2019/jam-sites/shohoku-college
 ## メンバー
 
 * 宮尾
+プログラム
 
 * 小澤
 プログラムできる。
 
 * 石井
-プログラムできる。
+企画
 
 * 落合
 　Maya Photoshop 
