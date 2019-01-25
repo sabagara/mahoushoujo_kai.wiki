@@ -24,9 +24,12 @@ https://globalgamejam.org/2019/jam-sites/shohoku-college
 
 * 宮尾
 
-
 * 小澤
+プログラムできる。
 
 * 石井
+プログラムできる。
 
 * 落合
+　Maya Photoshop 
+  グラフィック可能
