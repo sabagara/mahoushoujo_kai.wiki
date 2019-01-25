@@ -34,3 +34,4 @@ https://globalgamejam.org/2019/jam-sites/shohoku-college
 * 落合
 　Maya Photoshop 
   グラフィック可能
+
