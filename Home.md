@@ -9,6 +9,7 @@ https://globalgamejam.org/2019/jam-sites/shohoku-college
 
 * 宮尾
 
+
 * 小澤
 
 * 石井
