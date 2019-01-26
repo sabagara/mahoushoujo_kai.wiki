@@ -35,3 +35,5 @@ https://globalgamejam.org/2019/jam-sites/shohoku-college
 　Maya Photoshop 
   グラフィック可能
 
+https://area.autodesk.jp/movie/maya-learning-channel/
+
