@@ -2,8 +2,7 @@
 
 ようこそ！
 GGJ2019 湘北短期大学会場のチームです。
-
-https://globalgamejam.org/2019/jam-sites/shohoku-college
+https://globalgamejam.org/2019/games/安眠走　〜早くお家に帰らねば〜
 
 ## スケジュール
 
@@ -22,18 +21,7 @@ https://globalgamejam.org/2019/jam-sites/shohoku-college
 
 ## メンバー
 
-* 宮尾
-プログラム
-
-* 小澤
-プログラムできる。
-
-* 石井
-企画
-
-* 落合
-　Maya Photoshop 
-  グラフィック可能
-
-https://area.autodesk.jp/movie/maya-learning-channel/
-
+* 宮尾 (プログラム)
+* 小澤 (企画・モデリング・プログラム)
+* 石井 (企画・モデリング)
+* 落合 (モデリング アート キャラクターボイス)
